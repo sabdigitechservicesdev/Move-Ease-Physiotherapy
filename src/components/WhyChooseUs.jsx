@@ -1,5 +1,5 @@
 import React from 'react';
-import { ShieldCheck, UserCheck, Star, Users, Check, X, Clock, MapPin, Award } from 'lucide-react';
+import { ShieldCheck, UserCheck, Star, Users, Check, X, Clock, MapPin, Award, Syringe, Scissors } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 export default function WhyChooseUs() {
@@ -19,16 +19,6 @@ export default function WhyChooseUs() {
       title: "Patient-Focused Approach",
       desc: "We focus on individual attention, detailed consultations, and progress monitoring at every stage.",
     },
-    // {
-    //   icon: <ShieldCheck className="w-5 h-5 text-brand-600" />,
-    //   title: "Effective Pain Relief & Modern Rehab",
-    //   desc: "Utilizing scientifically proven methods and high-tech manual adjustments for rapid orthopedic and neuromuscular recovery.",
-    // },
-    // {
-    //   icon: <MapPin className="w-5 h-5 text-brand-600" />,
-    //   title: "Convenient Location & Hours",
-    //   desc: "Located in Salkia, Howrah, with flexible 8:30 AM to 8:30 PM working hours to suit your busy schedule.",
-    // },
   ];
 
   // Certified credentials data
@@ -207,7 +197,7 @@ export default function WhyChooseUs() {
 
         </div>
 
-        {/* Specialized Therapy in Action Gallery */}
+        {/* Specialized Therapy in Action Gallery - UPDATED with separate sections */}
         <motion.div
           initial="hidden"
           whileInView="show"
@@ -224,7 +214,7 @@ export default function WhyChooseUs() {
                 Advanced Treatment Techniques
               </h3>
               <p className="text-sm text-slate-500 leading-relaxed">
-                Our treatment plans leverage modern physiotherapy methodologies, combining expert hands-on joint mobilization with advanced tissue releases like dry needling, myofascial release, and kinesio taping.
+                Our treatment plans leverage modern physiotherapy methodologies, combining expert hands-on joint mobilization with advanced tissue releases.
               </p>
 
               <div className="space-y-3 pt-2">
@@ -236,16 +226,23 @@ export default function WhyChooseUs() {
                   </div>
                 </div>
                 <div className="flex items-start space-x-3 bg-slate-50 p-3.5 rounded-2xl border border-slate-100">
-                  <div className="w-1.5 h-1.5 rounded-full bg-brand-500 mt-2 shrink-0"></div>
+                  <div className="w-1.5 h-1.5 rounded-full bg-emerald-500 mt-2 shrink-0"></div>
                   <div>
-                    <span className="block font-bold text-slate-900 text-sm">Dry Needle & Myofascial Taping</span>
-                    <span className="text-xs text-slate-500">Targeted myofascial release for releasing deep knot triggers and muscle stress.</span>
+                    <span className="block font-bold text-slate-900 text-sm">Dry Needle Therapy</span>
+                    <span className="text-xs text-slate-500">Targeted trigger point release using sterile acupuncture needles to relieve deep muscle knots and chronic pain.</span>
+                  </div>
+                </div>
+                <div className="flex items-start space-x-3 bg-slate-50 p-3.5 rounded-2xl border border-slate-100">
+                  <div className="w-1.5 h-1.5 rounded-full bg-purple-500 mt-2 shrink-0"></div>
+                  <div>
+                    <span className="block font-bold text-slate-900 text-sm">Myofascial Taping</span>
+                    <span className="text-xs text-slate-500">Kinesio taping techniques to support muscles, reduce inflammation, and enhance recovery without restricting movement.</span>
                   </div>
                 </div>
               </div>
             </div>
 
-            <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-6">
               <div className="relative group overflow-hidden rounded-3xl shadow-xl aspect-square bg-slate-100 border-4 border-white">
                 <img
                   src="/therapy_session.png"
@@ -254,7 +251,7 @@ export default function WhyChooseUs() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-900/10 to-transparent flex flex-col justify-end p-5">
                   <span className="text-white font-display font-bold text-lg">Joint Mobilization</span>
-                  <span className="text-slate-300 text-xs mt-0.5">Spinal manipulation & manual adjustment specialist.</span>
+                  <span className="text-slate-300 text-xs mt-0.5">Manual adjustment specialist</span>
                 </div>
               </div>
               <div className="relative group overflow-hidden rounded-3xl shadow-xl aspect-square bg-slate-100 border-4 border-white">
@@ -264,8 +261,19 @@ export default function WhyChooseUs() {
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-900/10 to-transparent flex flex-col justify-end p-5">
-                  <span className="text-white font-display font-bold text-lg">Dry Needle & Taping</span>
-                  <span className="text-slate-300 text-xs mt-0.5">Kinesio taping & deep myofascial trigger point release.</span>
+                  <span className="text-white font-display font-bold text-lg">Dry Needle</span>
+                  <span className="text-slate-300 text-xs mt-0.5">Trigger point release</span>
+                </div>
+              </div>
+              <div className="relative group overflow-hidden rounded-3xl shadow-xl aspect-square bg-slate-100 border-4 border-white">
+                <img
+                  src="/myofascial_taping.png"
+                  alt="Myofascial Taping"
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-900/10 to-transparent flex flex-col justify-end p-5">
+                  <span className="text-white font-display font-bold text-lg">Myofascial Taping</span>
+                  <span className="text-slate-300 text-xs mt-0.5">Kinesio support & recovery</span>
                 </div>
               </div>
             </div>

@@ -90,9 +90,9 @@ export default function AreasServed() {
                 <span className="block font-display font-extrabold text-lg text-slate-900">
                   {area.name}
                 </span>
-                <span className="text-xs font-semibold text-brand-600 tracking-wide block mt-0.5">
+                {/* <span className="text-xs font-semibold text-brand-600 tracking-wide block mt-0.5">
                   {area.sub}
-                </span>
+                </span> */}
               </div>
             </motion.div>
           ))}

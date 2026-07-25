@@ -16,10 +16,10 @@ export default function DoctorProfile() {
   ];
 
   const experience = [
-    "Formur  Senior Physiotherapist at ILS Hospital Howrah",
-    "Formur  Senior Resident Physiotherapist at Portea Medical",
-    "Formur  Junior Physiotherapist at Shree Vishudhanand Hospital",
-    "Formur  Internee at Shishu Mangal Hospital (RKMSP)"
+    "Former  Senior Physiotherapist at ILS Hospital Howrah",
+    "Former  Senior Resident Physiotherapist at Portea Medical",
+    "Former  Junior Physiotherapist at Shree Vishudhanand Hospital",
+    "Former  Internee at Shishu Mangal Hospital (RKMSP)"
   ];
 
   const fadeRight = {
